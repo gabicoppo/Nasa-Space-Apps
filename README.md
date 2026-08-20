@@ -1,4 +1,4 @@
-# 🚀 BioAstra Navigator | NASA Space Apps Challenge
+# BioAstra Navigator | NASA Space Apps Challenge
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)
